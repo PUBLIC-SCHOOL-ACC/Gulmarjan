@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="CodeKids IT to'garagi bilan bog'lanish va ro'yxatdan o'tish formasi."
+    />
+    <title>Aloqa | CodeKids IT To'garagi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          CodeKids
+          <span>IT to'garagi</span>
+        </a>
+
+        <nav aria-label="Asosiy menyu">
+          <ul class="nav-list">
+            <li><a class="nav-link" href="index.html">Bosh sahifa</a></li>
+            <li><a class="nav-link" href="about.html">Biz haqimizda</a></li>
+            <li><a class="nav-link" href="gallery.html">Galereya</a></li>
+            <li><a class="nav-link active" href="contact.html">Aloqa</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-intro">
+        <div class="container section-copy narrow-copy">
+          <p class="section-tag">Aloqa</p>
+          <h1 class="section-title">Biz bilan bog'laning yoki to'garakka yoziling</h1>
+          <p class="section-text">
+            Quyidagi forma orqali ism, email va xabaringizni yuborishingiz mumkin. Bu bo'lim loyiha talabi uchun kerak bo'lgan formani ham o'z ichiga oladi.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-layout">
+          <div class="showcase-copy contact-copy">
+            <p class="section-tag">Manzil</p>
+            <h2 class="section-title">Maktabdagi IT xonasi</h2>
+            <p class="section-text">
+              Toshkent shahri, Yoshlar ko'chasi 15-uy. Mashg'ulotlar darsdan keyin olib boriladi va barcha qiziquvchilar uchun ochiq.
+            </p>
+
+            <div class="contact-list">
+              <p><strong>Telefon:</strong> +998 90 123 45 67</p>
+              <p><strong>Email:</strong> codekids@school.uz</p>
+              <p><strong>Ish vaqti:</strong> 14:00 - 17:00</p>
+            </div>
+
+            <figure class="image-frame contact-image">
+              <img
+                src="https://images.unsplash.com/photo-1516321310764-8d0a56ca4ef5?auto=format&fit=crop&w=1000&q=80"
+                alt="Kompyuter xonasidagi dars muhiti"
+              />
+            </figure>
+          </div>
+
+          <form class="contact-form" action="#" method="post">
+            <label for="name">Ism</label>
+            <input type="text" id="name" name="name" placeholder="Ismingizni kiriting" required />
+
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Email manzilingiz" required />
+
+            <label for="message">Xabar</label>
+            <textarea id="message" name="message" rows="7" placeholder="Savol yoki fikringizni yozing" required></textarea>
+
+            <button class="button button-dark" type="submit">Yuborish</button>
+            <p class="form-note">Bu demo forma bo'lib, loyihadagi forma talabini bajarish uchun qo'shildi.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <h2>CodeKids IT to'garagi</h2>
+          <p>Ro'yxatdan o'tish va qo'shimcha ma'lumot uchun forma yoki telefon orqali bog'laning.</p>
+        </div>
+        <p class="footer-note">2026 | O'quv loyihasi</p>
+      </div>
+    </footer>
+  </body>
+</html>
